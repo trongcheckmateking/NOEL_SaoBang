@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#060914">
+    <title>Noel · Sao băng</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <canvas aria-label="Bông tuyết pha lê, dải ngân hà và cây thông ánh hồng trên mặt hồ.
+                        Chạm để nghe nhạc, vuốt ngang để xoay cây."></canvas>
+
+    <nav aria-label="Trình phát">
+      <button id="replay" title="Phát lại" aria-label="Phát lại">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 11a8.35 8.35 0 1 1 2.1 7M4 4v7h7"/>
+        </svg>
+      </button>
+
+      <button id="sound" title="Bật nhạc" aria-label="Bật nhạc" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 9h4l5-4v14l-5-4H3z"/>
+          <path class="volume" d="M15.5 8a5.5 5.5 0 0 1 0 8m3-11a9 9 0 0 1 0 14"/>
+          <path class="mute" d="m16 10 5 5m0-5-5 5"/>
+        </svg>
+      </button>
+
+      <button id="full" title="Toàn màn hình" aria-label="Toàn màn hình">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/>
+        </svg>
+      </button>
+    </nav>
+
+    <div id="error" role="alert" hidden>
+      Hãy mở tệp bằng Chrome hoặc Safari có hỗ trợ WebGL để xem hiệu ứng.
+    </div>
+
+    <audio id="music" preload="auto" playsinline></audio>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
